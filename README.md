@@ -1,6 +1,8 @@
 # Hi 👋, I'm Ishant
 
+
 ### Passionate About Software Development and Cyber Security
+
 
 - 🌍 Living in Gurugram, Haryana
 - 📧 Contact me at ishantbadgujjar26@gmail.com
@@ -11,9 +13,6 @@
 
 🚀 Languages and Tools:
 
-<p align="left"> 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,python,java,nodejs,mysql,linux" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python" />
 </p>---
-
----
-
