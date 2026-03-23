@@ -1,6 +1,6 @@
-Hi 👋, I'm Ishant
+# Hi 👋, I'm Ishant
 
-Aspiring Web Developer and Tech Enthusiast
+### Passionate About Software Development and Cyber Security
 
 - 🌍 Living in Gurugram, Haryana
 - 📧 Contact me at ishantbadgujjar26@gmail.com
@@ -15,8 +15,5 @@ Aspiring Web Developer and Tech Enthusiast
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,python,java,nodejs,mysql,linux" />
 </p>---
 
-📊 GitHub Stats:
-
-"GitHub stats" (https://github-readme-stats.vercel.app/api?username=iishantsingh&show_icons=true)
-
 ---
+
