@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi 👋, I'm Ishant
 
-<!--
-**iishantsingh/iishantsingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Web Developer and Tech Enthusiast
 
-Here are some ideas to get you started:
+- 🌍 Living in Gurugram, Haryana
+- 📧 Contact me at ishantbadgujjar26@gmail.com
+- 🧠 Currently pursuing B.Tech in Computer Science (Cyber Security) at K.R. Mangalam University
+- 🤝 I'm open to collaborating on Web Development projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+🚀 Languages and Tools:
+
+<p align="left"> 
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,python,java,nodejs,mysql,linux" />
+</p>---
+
+📊 GitHub Stats:
+
+"GitHub stats" (https://github-readme-stats.vercel.app/api?username=iishantsingh&show_icons=true)
+
+---
